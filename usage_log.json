@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-02-14T23:16:12.608Z"
+  },
+  "users": {
+    "412681103024062494": {
+      "total": 91,
+      "commands": {
+        "!logs": 3,
+        "!char rank all": 10,
+        "!bots rank all": 11,
+        "!bots list": 1,
+        "!bots rank": 6,
+        "!guild progression": 6,
+        "!char": 5,
+        "!guild": 3,
+        "!raid": 21,
+        "!commands": 4,
+        "!task": 14,
+        "!tasks": 4,
+        "!bot": 3
+      },
+      "lastSeenAt": "2026-02-14T23:16:11.849Z"
+    },
+    "258779073998880769": {
+      "total": 13,
+      "commands": {
+        "!bots": 1,
+        "!bots list": 3,
+        "!bots list all": 1,
+        "!bots rank": 3,
+        "!bots rank all": 2,
+        "!tasks": 1,
+        "!task": 1,
+        "!char rank all": 1
+      },
+      "lastSeenAt": "2026-02-09T00:28:04.820Z"
+    }
+  }
+}
